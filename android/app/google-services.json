@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "209276557730",
+    "project_id": "entity-musicapp",
+    "storage_bucket": "entity-musicapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209276557730:android:8dcfaa7e3eb0134b68fafb",
+        "android_client_info": {
+          "package_name": "com.entity.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFgQN0sB8y6hZ4SGxxk9mXyXOjEl76Ehk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209276557730:android:d01ef46d993bda1f68fafb",
+        "android_client_info": {
+          "package_name": "com.entity.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFgQN0sB8y6hZ4SGxxk9mXyXOjEl76Ehk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

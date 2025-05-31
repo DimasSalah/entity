@@ -1,0 +1,2 @@
+/Users/mymac/development/project/entity/android/app/.cxx/Debug/3j4n4f4w/x86/CMakeFiles/edit_cache.dir
+/Users/mymac/development/project/entity/android/app/.cxx/Debug/3j4n4f4w/x86/CMakeFiles/rebuild_cache.dir
